@@ -1,0 +1,184 @@
+[gd_scene load_steps=4 format=3 uid="uid://di3aass6f1fcr"]
+
+[ext_resource type="Script" uid="uid://skuebon7x3vd" path="res://scripts/StatsMenu.cs" id="1_hf3va"]
+[ext_resource type="StyleBox" uid="uid://bcubp13mmd1st" path="res://resources/random/TextBoxPanel.tres" id="1_wk6j0"]
+[ext_resource type="FontFile" uid="uid://mh1wj11mr8bw" path="res://assets/m5x7.ttf" id="2_hf3va"]
+
+[node name="StatsMenu" type="Control"]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 1280.0
+offset_bottom = 720.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 4
+script = ExtResource("1_hf3va")
+metadata/_edit_use_anchors_ = true
+
+[node name="PanelContainer" type="PanelContainer" parent="."]
+layout_mode = 0
+offset_left = 415.0
+offset_top = 66.0
+offset_right = 1034.0
+offset_bottom = 675.0
+theme_override_styles/panel = ExtResource("1_wk6j0")
+
+[node name="MarginContainer" type="MarginContainer" parent="PanelContainer"]
+layout_mode = 2
+theme_override_constants/margin_left = 0
+theme_override_constants/margin_top = 20
+theme_override_constants/margin_bottom = 20
+
+[node name="VBoxContainer" type="VBoxContainer" parent="PanelContainer/MarginContainer"]
+layout_mode = 2
+
+[node name="Main Stats" type="HBoxContainer" parent="PanelContainer/MarginContainer/VBoxContainer"]
+custom_minimum_size = Vector2(0, 375)
+layout_mode = 2
+size_flags_horizontal = 4
+alignment = 1
+
+[node name="StatNames" type="VBoxContainer" parent="PanelContainer/MarginContainer/VBoxContainer/Main Stats"]
+custom_minimum_size = Vector2(200, 0)
+layout_mode = 2
+
+[node name="LvlLabel" type="Label" parent="PanelContainer/MarginContainer/VBoxContainer/Main Stats/StatNames"]
+custom_minimum_size = Vector2(0, 75)
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_hf3va")
+theme_override_font_sizes/font_size = 64
+text = "Level"
+
+[node name="HPLabel" type="Label" parent="PanelContainer/MarginContainer/VBoxContainer/Main Stats/StatNames"]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_hf3va")
+theme_override_font_sizes/font_size = 64
+text = "HP"
+
+[node name="MPLabel" type="Label" parent="PanelContainer/MarginContainer/VBoxContainer/Main Stats/StatNames"]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_hf3va")
+theme_override_font_sizes/font_size = 64
+text = "MP"
+
+[node name="OffLabel" type="Label" parent="PanelContainer/MarginContainer/VBoxContainer/Main Stats/StatNames"]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_hf3va")
+theme_override_font_sizes/font_size = 64
+text = "Offense"
+
+[node name="DefLabel" type="Label" parent="PanelContainer/MarginContainer/VBoxContainer/Main Stats/StatNames"]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_hf3va")
+theme_override_font_sizes/font_size = 64
+text = "Defense"
+
+[node name="SpdLabel" type="Label" parent="PanelContainer/MarginContainer/VBoxContainer/Main Stats/StatNames"]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_hf3va")
+theme_override_font_sizes/font_size = 64
+text = "Speed"
+
+[node name="StatValues" type="VBoxContainer" parent="PanelContainer/MarginContainer/VBoxContainer/Main Stats"]
+layout_mode = 2
+
+[node name="LvlValue" type="Label" parent="PanelContainer/MarginContainer/VBoxContainer/Main Stats/StatValues"]
+custom_minimum_size = Vector2(0, 75)
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_hf3va")
+theme_override_font_sizes/font_size = 64
+text = "1"
+
+[node name="HPContainer" type="HBoxContainer" parent="PanelContainer/MarginContainer/VBoxContainer/Main Stats/StatValues"]
+layout_mode = 2
+
+[node name="CurrentHPValue" type="Label" parent="PanelContainer/MarginContainer/VBoxContainer/Main Stats/StatValues/HPContainer"]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_hf3va")
+theme_override_font_sizes/font_size = 64
+text = "27"
+
+[node name="Separator" type="Label" parent="PanelContainer/MarginContainer/VBoxContainer/Main Stats/StatValues/HPContainer"]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_hf3va")
+theme_override_font_sizes/font_size = 64
+text = "/"
+
+[node name="MaxHPValue" type="Label" parent="PanelContainer/MarginContainer/VBoxContainer/Main Stats/StatValues/HPContainer"]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_hf3va")
+theme_override_font_sizes/font_size = 64
+text = "30"
+
+[node name="MPContainer" type="HBoxContainer" parent="PanelContainer/MarginContainer/VBoxContainer/Main Stats/StatValues"]
+layout_mode = 2
+
+[node name="CurrentMPValue" type="Label" parent="PanelContainer/MarginContainer/VBoxContainer/Main Stats/StatValues/MPContainer"]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_hf3va")
+theme_override_font_sizes/font_size = 64
+text = "9"
+
+[node name="Separator" type="Label" parent="PanelContainer/MarginContainer/VBoxContainer/Main Stats/StatValues/MPContainer"]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_hf3va")
+theme_override_font_sizes/font_size = 64
+text = "/"
+
+[node name="MaxMPValue" type="Label" parent="PanelContainer/MarginContainer/VBoxContainer/Main Stats/StatValues/MPContainer"]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_hf3va")
+theme_override_font_sizes/font_size = 64
+text = "10"
+
+[node name="OffValue" type="Label" parent="PanelContainer/MarginContainer/VBoxContainer/Main Stats/StatValues"]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_hf3va")
+theme_override_font_sizes/font_size = 64
+text = "1"
+
+[node name="DefValue" type="Label" parent="PanelContainer/MarginContainer/VBoxContainer/Main Stats/StatValues"]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_hf3va")
+theme_override_font_sizes/font_size = 64
+text = "1"
+
+[node name="SpdValue" type="Label" parent="PanelContainer/MarginContainer/VBoxContainer/Main Stats/StatValues"]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_hf3va")
+theme_override_font_sizes/font_size = 64
+text = "1"
+
+[node name="Other Stats" type="HBoxContainer" parent="PanelContainer/MarginContainer/VBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_stretch_ratio = 0.0
+
+[node name="EXPLabel" type="Label" parent="PanelContainer/MarginContainer/VBoxContainer/Other Stats"]
+custom_minimum_size = Vector2(100, 75)
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_hf3va")
+theme_override_font_sizes/font_size = 64
+text = "EXP"
+
+[node name="EXPValue" type="Label" parent="PanelContainer/MarginContainer/VBoxContainer/Other Stats"]
+custom_minimum_size = Vector2(200, 75)
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_hf3va")
+theme_override_font_sizes/font_size = 64
+text = "20"
+
+[node name="AilmentValue" type="Label" parent="PanelContainer/MarginContainer/VBoxContainer/Other Stats"]
+custom_minimum_size = Vector2(0, 75)
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_hf3va")
+theme_override_font_sizes/font_size = 64
+text = "OK"
+
+[node name="Info" type="Label" parent="PanelContainer/MarginContainer/VBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_fonts/font = ExtResource("2_hf3va")
+theme_override_font_sizes/font_size = 48
+text = "Press Y to return
+to the field menu   "

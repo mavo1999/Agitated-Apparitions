@@ -1,0 +1,21 @@
+[gd_scene load_steps=2 format=3 uid="uid://ck152708em6n7"]
+
+[ext_resource type="Script" uid="uid://b7ym8f107vgpv" path="res://scripts/GameManager.cs" id="1_elqb8"]
+
+[node name="Main" type="Node2D"]
+
+[node name="Menu" type="CanvasLayer" parent="." groups=["Menu"]]
+process_mode = 3
+
+[node name="BattleScene" type="CanvasLayer" parent="."]
+process_mode = 3
+
+[node name="CurrentRoom" type="Node2D" parent="." groups=["CurrentRoom"]]
+process_mode = 1
+
+[node name="PlayerContainer" type="Node2D" parent="." groups=["PlayerContainer"]]
+process_mode = 1
+
+[node name="GameManager" type="Node" parent="." groups=["GameManager"]]
+process_mode = 3
+script = ExtResource("1_elqb8")

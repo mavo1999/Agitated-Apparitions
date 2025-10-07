@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="Clothing" load_steps=2 format=3 uid="uid://codknyqv5c3i2"]
+
+[ext_resource type="Script" uid="uid://cfwel5axa68lm" path="res://scripts/res_scripts/Clothing.cs" id="1_cfhlv"]
+
+[resource]
+script = ExtResource("1_cfhlv")
+BonusDefense = 11
+BonusMaxHP = 0
+BonusMaxMP = 0
+Name = "Leather Jacket"
+metadata/_custom_type_script = "uid://cfwel5axa68lm"

@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="Consumable" load_steps=2 format=3 uid="uid://c2312k753g8vq"]
+
+[ext_resource type="Script" uid="uid://d2v0h1evocxng" path="res://scripts/res_scripts/Consumable.cs" id="1_w47ba"]
+
+[resource]
+script = ExtResource("1_w47ba")
+AmountHealth = 0
+AmountMana = 10
+Name = "Red Wine"
+metadata/_custom_type_script = "uid://d2v0h1evocxng"

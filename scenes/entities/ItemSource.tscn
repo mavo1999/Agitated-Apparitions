@@ -1,0 +1,15 @@
+[gd_scene load_steps=3 format=3 uid="uid://l0lnjq03f0bn"]
+
+[ext_resource type="Script" uid="uid://cy0nrps7ucmbd" path="res://scripts/ItemSource.cs" id="1_20nh2"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_otasu"]
+
+[node name="ItemSource" type="Area2D"]
+collision_layer = 0
+collision_mask = 8
+script = ExtResource("1_20nh2")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("CircleShape2D_otasu")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

@@ -1,0 +1,44 @@
+[gd_scene load_steps=3 format=3 uid="uid://c3dthrkngwo0l"]
+
+[ext_resource type="StyleBox" uid="uid://bcubp13mmd1st" path="res://resources/random/TextBoxPanel.tres" id="1_hyicp"]
+[ext_resource type="FontFile" uid="uid://mh1wj11mr8bw" path="res://assets/m5x7.ttf" id="2_j8qfw"]
+
+[node name="ItemContextMenu" type="Control"]
+layout_mode = 3
+anchors_preset = 0
+
+[node name="PanelContainer" type="PanelContainer" parent="."]
+layout_mode = 0
+offset_left = 1013.0
+offset_top = 84.0
+offset_right = 1245.0
+offset_bottom = 321.0
+theme_override_styles/panel = ExtResource("1_hyicp")
+
+[node name="MarginContainer" type="MarginContainer" parent="PanelContainer"]
+layout_mode = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="PanelContainer/MarginContainer"]
+layout_mode = 2
+size_flags_horizontal = 4
+
+[node name="UseBtn" type="Button" parent="PanelContainer/MarginContainer/VBoxContainer"]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_j8qfw")
+theme_override_font_sizes/font_size = 64
+text = "Use"
+flat = true
+
+[node name="DropBtn" type="Button" parent="PanelContainer/MarginContainer/VBoxContainer"]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_j8qfw")
+theme_override_font_sizes/font_size = 64
+text = "Drop"
+flat = true
+
+[node name="InfoBtn" type="Button" parent="PanelContainer/MarginContainer/VBoxContainer"]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_j8qfw")
+theme_override_font_sizes/font_size = 64
+text = "Info"
+flat = true

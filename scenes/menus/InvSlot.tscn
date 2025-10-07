@@ -1,0 +1,14 @@
+[gd_scene load_steps=3 format=3 uid="uid://ciqr1hibuc7ys"]
+
+[ext_resource type="FontFile" uid="uid://mh1wj11mr8bw" path="res://assets/m5x7.ttf" id="1_364tm"]
+[ext_resource type="Script" uid="uid://cbwmjdx15xa8r" path="res://scripts/InvSlot.cs" id="2_plllq"]
+
+[node name="ItemSlot" type="Button"]
+custom_minimum_size = Vector2(300, 0)
+focus_neighbor_left = NodePath("../../ItemArray2/ItemBtn3")
+focus_neighbor_right = NodePath("../../ItemArray2/ItemBtn3")
+theme_override_fonts/font = ExtResource("1_364tm")
+theme_override_font_sizes/font_size = 64
+text = "Item"
+flat = true
+script = ExtResource("2_plllq")

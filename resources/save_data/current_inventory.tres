@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="Inventory" load_steps=9 format=3 uid="uid://ero0un3pid6k"]
+
+[ext_resource type="Script" uid="uid://bset1y2507f0t" path="res://scripts/res_scripts/Item.cs" id="1_emqpj"]
+[ext_resource type="Resource" uid="uid://dv61exw05opfx" path="res://resources/items/bread.tres" id="2_jcbes"]
+[ext_resource type="Resource" uid="uid://lyrruv6v6xxo" path="res://resources/items/brass_saber.tres" id="2_nrkga"]
+[ext_resource type="Resource" uid="uid://c2312k753g8vq" path="res://resources/items/red_wine.tres" id="3_fbrus"]
+[ext_resource type="Resource" uid="uid://cx2alqc5y5dq" path="res://resources/items/baton.tres" id="4_emqpj"]
+[ext_resource type="Script" uid="uid://ciok85n3grjo5" path="res://scripts/res_scripts/Inventory.cs" id="5_nwiar"]
+[ext_resource type="Resource" uid="uid://ddvvdou6f6t6s" path="res://resources/items/old_trench_coat.tres" id="6_nwiar"]
+[ext_resource type="Resource" uid="uid://codknyqv5c3i2" path="res://resources/items/leather_jacket.tres" id="7_2if32"]
+
+[resource]
+script = ExtResource("5_nwiar")
+items = Array[ExtResource("1_emqpj")]([ExtResource("4_emqpj"), ExtResource("2_nrkga"), ExtResource("2_jcbes"), ExtResource("3_fbrus"), ExtResource("3_fbrus"), ExtResource("2_jcbes"), ExtResource("3_fbrus"), ExtResource("6_nwiar"), ExtResource("7_2if32"), ExtResource("3_fbrus"), ExtResource("2_jcbes"), ExtResource("2_jcbes"), ExtResource("2_jcbes")])
+metadata/_custom_type_script = "uid://ciok85n3grjo5"

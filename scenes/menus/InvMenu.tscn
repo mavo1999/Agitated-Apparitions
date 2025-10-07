@@ -1,0 +1,154 @@
+[gd_scene load_steps=5 format=3 uid="uid://bq83drka8l6rg"]
+
+[ext_resource type="StyleBox" uid="uid://bcubp13mmd1st" path="res://resources/random/TextBoxPanel.tres" id="1_363fk"]
+[ext_resource type="Script" uid="uid://bsaefc4jtwd3m" path="res://scripts/InvMenu.cs" id="1_uuwra"]
+[ext_resource type="PackedScene" uid="uid://ciqr1hibuc7ys" path="res://scenes/menus/InvSlot.tscn" id="3_rf1m0"]
+[ext_resource type="Texture2D" uid="uid://3b2sgw280cja" path="res://resources/random/Cursor.png" id="3_uuwra"]
+
+[node name="InvMenu" type="Control"]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 1280.0
+offset_bottom = 720.0
+size_flags_horizontal = 0
+size_flags_vertical = 0
+script = ExtResource("1_uuwra")
+
+[node name="PanelContainer" type="PanelContainer" parent="."]
+layout_mode = 0
+offset_left = 353.0
+offset_top = 91.0
+offset_right = 928.0
+offset_bottom = 590.0
+theme_override_styles/panel = ExtResource("1_363fk")
+
+[node name="MarginContainer" type="MarginContainer" parent="PanelContainer"]
+layout_mode = 2
+
+[node name="Items" type="HBoxContainer" parent="PanelContainer/MarginContainer"]
+layout_mode = 2
+
+[node name="InvSlotContainer1" type="VBoxContainer" parent="PanelContainer/MarginContainer/Items"]
+layout_mode = 2
+
+[node name="ItemSlot0" parent="PanelContainer/MarginContainer/Items/InvSlotContainer1" instance=ExtResource("3_rf1m0")]
+layout_mode = 2
+focus_neighbor_left = NodePath("../../InvSlotContainer2/ItemSlot7")
+focus_neighbor_top = NodePath("../ItemSlot6")
+focus_neighbor_right = NodePath("../../InvSlotContainer2/ItemSlot7")
+focus_neighbor_bottom = NodePath("../ItemSlot1")
+text = " "
+
+[node name="ItemSlot1" parent="PanelContainer/MarginContainer/Items/InvSlotContainer1" instance=ExtResource("3_rf1m0")]
+layout_mode = 2
+focus_neighbor_left = NodePath("../../InvSlotContainer2/ItemSlot8")
+focus_neighbor_top = NodePath("../ItemSlot0")
+focus_neighbor_right = NodePath("../../InvSlotContainer2/ItemSlot8")
+focus_neighbor_bottom = NodePath("../ItemSlot2")
+text = " "
+
+[node name="ItemSlot2" parent="PanelContainer/MarginContainer/Items/InvSlotContainer1" instance=ExtResource("3_rf1m0")]
+layout_mode = 2
+focus_neighbor_left = NodePath("../../InvSlotContainer2/ItemSlot9")
+focus_neighbor_top = NodePath("../ItemSlot1")
+focus_neighbor_right = NodePath("../../InvSlotContainer2/ItemSlot9")
+focus_neighbor_bottom = NodePath("../ItemSlot3")
+text = " "
+
+[node name="ItemSlot3" parent="PanelContainer/MarginContainer/Items/InvSlotContainer1" instance=ExtResource("3_rf1m0")]
+layout_mode = 2
+focus_neighbor_left = NodePath("../../InvSlotContainer2/ItemSlot10")
+focus_neighbor_top = NodePath("../ItemSlot2")
+focus_neighbor_right = NodePath("../../InvSlotContainer2/ItemSlot10")
+focus_neighbor_bottom = NodePath("../ItemSlot4")
+text = " "
+
+[node name="ItemSlot4" parent="PanelContainer/MarginContainer/Items/InvSlotContainer1" instance=ExtResource("3_rf1m0")]
+layout_mode = 2
+focus_neighbor_left = NodePath("../../InvSlotContainer2/ItemSlot11")
+focus_neighbor_top = NodePath("../ItemSlot3")
+focus_neighbor_right = NodePath("../../InvSlotContainer2/ItemSlot11")
+focus_neighbor_bottom = NodePath("../ItemSlot5")
+text = " "
+
+[node name="ItemSlot5" parent="PanelContainer/MarginContainer/Items/InvSlotContainer1" instance=ExtResource("3_rf1m0")]
+layout_mode = 2
+focus_neighbor_left = NodePath("../../InvSlotContainer2/ItemSlot12")
+focus_neighbor_top = NodePath("../ItemSlot4")
+focus_neighbor_right = NodePath("../../InvSlotContainer2/ItemSlot12")
+focus_neighbor_bottom = NodePath("../ItemSlot6")
+text = " "
+
+[node name="ItemSlot6" parent="PanelContainer/MarginContainer/Items/InvSlotContainer1" instance=ExtResource("3_rf1m0")]
+layout_mode = 2
+focus_neighbor_left = NodePath("../../InvSlotContainer2/ItemSlot13")
+focus_neighbor_top = NodePath("../ItemSlot5")
+focus_neighbor_right = NodePath("../../InvSlotContainer2/ItemSlot13")
+focus_neighbor_bottom = NodePath("../ItemSlot0")
+text = " "
+
+[node name="InvSlotContainer2" type="VBoxContainer" parent="PanelContainer/MarginContainer/Items"]
+layout_mode = 2
+
+[node name="ItemSlot7" parent="PanelContainer/MarginContainer/Items/InvSlotContainer2" instance=ExtResource("3_rf1m0")]
+layout_mode = 2
+focus_neighbor_left = NodePath("../../InvSlotContainer1/ItemSlot0")
+focus_neighbor_top = NodePath("../ItemSlot13")
+focus_neighbor_right = NodePath("../../InvSlotContainer1/ItemSlot0")
+focus_neighbor_bottom = NodePath("../ItemSlot8")
+text = " "
+
+[node name="ItemSlot8" parent="PanelContainer/MarginContainer/Items/InvSlotContainer2" instance=ExtResource("3_rf1m0")]
+layout_mode = 2
+focus_neighbor_left = NodePath("../../InvSlotContainer1/ItemSlot1")
+focus_neighbor_top = NodePath("../ItemSlot7")
+focus_neighbor_right = NodePath("../../InvSlotContainer1/ItemSlot1")
+focus_neighbor_bottom = NodePath("../ItemSlot9")
+text = " "
+
+[node name="ItemSlot9" parent="PanelContainer/MarginContainer/Items/InvSlotContainer2" instance=ExtResource("3_rf1m0")]
+layout_mode = 2
+focus_neighbor_left = NodePath("../../InvSlotContainer1/ItemSlot2")
+focus_neighbor_top = NodePath("../ItemSlot8")
+focus_neighbor_right = NodePath("../../InvSlotContainer1/ItemSlot2")
+focus_neighbor_bottom = NodePath("../ItemSlot10")
+text = " "
+
+[node name="ItemSlot10" parent="PanelContainer/MarginContainer/Items/InvSlotContainer2" instance=ExtResource("3_rf1m0")]
+layout_mode = 2
+focus_neighbor_left = NodePath("../../InvSlotContainer1/ItemSlot3")
+focus_neighbor_top = NodePath("../ItemSlot9")
+focus_neighbor_right = NodePath("../../InvSlotContainer1/ItemSlot3")
+focus_neighbor_bottom = NodePath("../ItemSlot11")
+text = " "
+
+[node name="ItemSlot11" parent="PanelContainer/MarginContainer/Items/InvSlotContainer2" instance=ExtResource("3_rf1m0")]
+layout_mode = 2
+focus_neighbor_left = NodePath("../../InvSlotContainer1/ItemSlot4")
+focus_neighbor_top = NodePath("../ItemSlot10")
+focus_neighbor_right = NodePath("../../InvSlotContainer1/ItemSlot4")
+focus_neighbor_bottom = NodePath("../ItemSlot12")
+text = " "
+
+[node name="ItemSlot12" parent="PanelContainer/MarginContainer/Items/InvSlotContainer2" instance=ExtResource("3_rf1m0")]
+layout_mode = 2
+focus_neighbor_left = NodePath("../../InvSlotContainer1/ItemSlot5")
+focus_neighbor_top = NodePath("../ItemSlot11")
+focus_neighbor_right = NodePath("../../InvSlotContainer1/ItemSlot5")
+focus_neighbor_bottom = NodePath("../ItemSlot13")
+text = " "
+
+[node name="ItemSlot13" parent="PanelContainer/MarginContainer/Items/InvSlotContainer2" instance=ExtResource("3_rf1m0")]
+layout_mode = 2
+focus_neighbor_left = NodePath("../../InvSlotContainer1/ItemSlot6")
+focus_neighbor_top = NodePath("../ItemSlot12")
+focus_neighbor_right = NodePath("../../InvSlotContainer1/ItemSlot6")
+focus_neighbor_bottom = NodePath("../ItemSlot7")
+text = " "
+
+[node name="Cursor" type="Sprite2D" parent="PanelContainer/MarginContainer/Items"]
+texture_filter = 1
+position = Vector2(15, 19)
+scale = Vector2(2, 2)
+texture = ExtResource("3_uuwra")
+centered = false

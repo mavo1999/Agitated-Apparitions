@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="Weapon" load_steps=2 format=3 uid="uid://lyrruv6v6xxo"]
+
+[ext_resource type="Script" uid="uid://b5tncqtwh8cms" path="res://scripts/res_scripts/Weapon.cs" id="1_a0apk"]
+
+[resource]
+script = ExtResource("1_a0apk")
+BonusStrength = 8
+Name = "Brass Saber"
+metadata/_custom_type_script = "uid://b5tncqtwh8cms"

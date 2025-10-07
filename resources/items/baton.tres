@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="Weapon" load_steps=2 format=3 uid="uid://cx2alqc5y5dq"]
+
+[ext_resource type="Script" uid="uid://b5tncqtwh8cms" path="res://scripts/res_scripts/Weapon.cs" id="1_7as3k"]
+
+[resource]
+script = ExtResource("1_7as3k")
+BonusStrength = 4
+Name = "Baton"
+metadata/_custom_type_script = "uid://b5tncqtwh8cms"
